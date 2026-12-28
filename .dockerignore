@@ -1,0 +1,11 @@
+.git
+.github
+.vscode
+**/node_modules
+**/npm-debug.log
+**/coverage
+**/.terraform
+**/terraform.tfstate*
+**/*.tfstate.backup
+docs
+security/fixtures

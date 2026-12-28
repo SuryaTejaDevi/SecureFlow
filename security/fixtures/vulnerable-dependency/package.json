@@ -1,0 +1,9 @@
+{
+  "name": "intentionally-vulnerable-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Isolated fixture for demonstrating dependency audit policy gates.",
+  "dependencies": {
+    "lodash": "4.17.20"
+  }
+}

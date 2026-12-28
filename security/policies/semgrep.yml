@@ -1,0 +1,25 @@
+rules:
+  - id: javascript-dynamic-eval
+    languages:
+      - javascript
+    message: Avoid eval because it executes dynamically supplied code.
+    severity: ERROR
+    metadata:
+      category: security
+      confidence: HIGH
+      technology:
+        - nodejs
+    pattern: eval(...)
+  - id: javascript-shell-command-concatenation
+    languages:
+      - javascript
+    message: Do not concatenate untrusted input into shell commands.
+    severity: ERROR
+    metadata:
+      category: security
+      confidence: HIGH
+      technology:
+        - nodejs
+    pattern-either:
+      - pattern: exec($COMMAND + $INPUT)
+      - pattern: exec(`...${$INPUT}...`)

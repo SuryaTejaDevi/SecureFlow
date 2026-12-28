@@ -1,0 +1,5 @@
+[allowlist]
+description = "Exclude isolated scanner demonstration fixtures from baseline scans."
+paths = [
+  '''security/fixtures/''',
+]

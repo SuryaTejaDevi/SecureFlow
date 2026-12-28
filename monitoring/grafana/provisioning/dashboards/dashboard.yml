@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: Secure Pipeline
+    orgId: 1
+    folder: Secure Pipeline
+    type: file
+    disableDeletion: true
+    editable: false
+    options:
+      path: /etc/grafana/dashboards
